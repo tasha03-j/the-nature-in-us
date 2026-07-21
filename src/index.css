@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-serif: "Playfair Display", Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Organic Earthy Palette (Clean Minimalism Theme) */
+  --color-earth-dark: #2D2D2D;      /* Charcoal dark primary */
+  --color-earth-sand: #FDFAF6;      /* Off-white warm canvas */
+  --color-earth-beige: #E8E4DE;     /* Muted beige dividers */
+  --color-earth-clay: #F5F2ED;      /* Subdued clay background panels */
+  
+  --color-sage-light: #EEF1ED;      /* Soft leaf sage background */
+  --color-sage-medium: #7A8D7A;     /* Medium sage green accent */
+  --color-sage-dark: #5A6A5A;       /* Deep moss-green headers */
+  --color-sage-deep: #485748;       /* Very dark pine green */
+  
+  --color-terracotta-light: #F7EEE9; /* Very soft terracotta peach */
+  --color-terracotta-medium: #B06A51;/* Warm terracotta clay accent */
+  --color-terracotta-dark: #914D35;  /* Deep terracotta brick red */
+}
+
+/* Base resets for a peaceful paper-like feel */
+body {
+  background-color: var(--color-earth-sand);
+  color: var(--color-earth-dark);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Beautiful custom smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar to match the design */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-earth-sand);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-earth-beige);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-sage-medium);
+}

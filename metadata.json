@@ -1,0 +1,6 @@
+{
+  "name": "The Nature in Us",
+  "description": "A calm, minimalist personal website and journal inspired by nature, featuring reflections, book summaries, and a beautiful contact page.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
