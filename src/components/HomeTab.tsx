@@ -36,7 +36,7 @@ export default function HomeTab({ posts, currentReads, onReadPost, onNavigate, s
     </span>
   );
 
-  const heroImageUrl = siteSettings.homepageHeroImageUrl || "/src/assets/images/nature_hero_1784533307425.jpg";
+  const heroImageUrl = siteSettings.homepageHeroImageUrl || "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1600&q=80";
 
   // Dynamic category lists from posts
   const dynamicCategories = Array.from(new Set(posts.map(p => p.category).filter(Boolean)));

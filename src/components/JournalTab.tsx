@@ -73,13 +73,13 @@ export default function JournalTab({
   const [newExcerpt, setNewExcerpt] = useState('');
   const [newContent, setNewContent] = useState('');
   const [newTagsString, setNewTagsString] = useState('');
-  const [newCoverPreset, setNewCoverPreset] = useState('/src/assets/images/nature_hero_1784533307425.jpg');
+  const [newCoverPreset, setNewCoverPreset] = useState('https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1600&q=80');
   const [newCoverUrl, setNewCoverUrl] = useState('');
 
   const categories = ['All', 'Ecology', 'Community', 'Health', 'Psychology', 'Nutrition', 'Culture', 'Books', 'Travel', 'Reflections', 'Field Notes'];
   
   const coverPresets = [
-    { name: 'Pine Forest (Hero)', url: '/src/assets/images/nature_hero_1784533307425.jpg' },
+    { name: 'Pine Forest (Hero)', url: 'https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1600&q=80' },
     { name: 'Seedling Sprout', url: '/src/assets/images/organic_growth_1784533321116.jpg' },
     { name: 'Warm Meadow', url: 'https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&q=80&w=600' },
     { name: 'Forest Path', url: 'https://images.unsplash.com/photo-1444464666168-49d633b86797?auto=format&fit=crop&q=80&w=600' },
@@ -772,72 +772,13 @@ export default function JournalTab({
             )}
 
             {/* Journal Magazine Grid */}
-            {filteredPosts.length > 0 ? (
-              <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-                {filteredPosts.map((post) => (
-                  <motion.div
-                    key={post.id}
-                    layout
-                    whileHover={{ y: -4 }}
-                    transition={{ duration: 0.3 }}
-                    className="group flex flex-col justify-between bg-white rounded-2xl overflow-hidden border border-earth-beige hover:border-sage-medium/30 hover:shadow-md transition-all duration-300"
-                  >
-                    <div onClick={() => { setActivePost(post); window.scrollTo({ top: 0, behavior: 'instant' }); }} className="cursor-pointer">
-                      {/* Featured Image */}
-                      <div className="relative h-48 overflow-hidden bg-earth-beige/10">
-                        <img
-                          src={post.featuredImage}
-                          alt={post.title}
-                          referrerPolicy="no-referrer"
-                          className="w-full h-full object-cover group-hover:scale-102 transition-transform duration-700"
-                        />
-                        <div className="absolute top-3 left-3 bg-earth-sand/90 backdrop-blur-sm px-2 py-0.5 rounded font-mono text-[9px] text-sage-dark border border-earth-beige/50">
-                          {post.category}
-                        </div>
-                      </div>
-
-                      {/* Content Summary */}
-                      <div className="p-6 space-y-3">
-                        <div className="flex items-center gap-2 font-mono text-[10px] text-sage-dark/60">
-                          <span>{post.date}</span>
-                          <span>•</span>
-                          <span>{post.readTime}</span>
-                        </div>
-
-                        <h3 className="font-serif text-lg font-bold text-earth-dark group-hover:text-sage-dark leading-snug transition-colors line-clamp-2">
-                          {post.title}
-                        </h3>
-
-                        <p className="font-sans text-xs sm:text-sm text-sage-dark/80 leading-relaxed font-light line-clamp-3">
-                          {post.excerpt}
-                        </p>
-                      </div>
-                    </div>
-
-                    {/* Tags Footer */}
-                    <div className="px-6 pb-6 pt-3 flex flex-wrap gap-1.5 border-t border-earth-beige/10">
-                      {post.tags.slice(0, 3).map((tag) => (
-                        <button
-                          key={tag}
-                          onClick={() => setSelectedTag(tag)}
-                          className="font-mono text-[9px] px-2 py-0.5 rounded bg-earth-sand border border-earth-beige text-sage-dark hover:border-sage-medium transition-colors focus:outline-none"
-                        >
-                          #{tag}
-                        </button>
-                      ))}
-                    </div>
-                  </motion.div>
-                ))}
-              </div>
-            ) : (
-              <div className="text-center py-20 bg-white border border-earth-beige rounded-2xl space-y-3 max-w-md mx-auto">
-                <PenTool className="mx-auto text-sage-medium/40" size={32} />
-                <h4 className="font-serif text-lg font-semibold text-earth-dark">No entries found</h4>
-                <p className="font-sans text-xs text-sage-dark/70 font-light">
-                  Try adjusting your search terms or selecting another category.
-                </p>
-              </div>
-            )}
+            <div className="text-center py-20 bg-white border border-earth-beige rounded-2xl space-y-4 max-w-md mx-auto shadow-sm p-8">
+              <PenTool className="mx-auto text-sage-medium/50" size={36} />
+              <h4 className="font-serif text-lg font-semibold text-earth-dark">Articles coming soon.</h4>
+              <p className="font-sans text-xs sm:text-sm text-sage-dark/70 font-light leading-relaxed max-w-xs mx-auto">
+                I am preparing to write and share honest reflections on ecology, community, and regenerative living.
+              </p>
+            </div>
           </motion.div>
         )}
       </AnimatePresence>
